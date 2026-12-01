@@ -1,0 +1,55 @@
+body{
+     background-color:white;
+}
+.nav{
+    background-color:white;
+    width: 15%;
+    padding: 70px;
+}
+.discount{
+    background-color: purple;
+}
+a{
+    text-decoration: none;
+    color: black;
+    text-transform: uppercase;
+    /* margin: 10px;
+    padding: 10px; */
+    font-family: sans-serif;
+    font-size: 14px;
+}
+a:hover{
+    color: orange;
+}
+.product{
+    display: flex;
+}
+button{
+    color: white;
+    background-color: black;
+    border: none;
+    font-size: 16px;
+    height: 50px;
+    width: 150px;
+    padding: 10px;
+}
+.discount{
+    color: white;
+    background-color: orange;
+}
+.discount:hover{
+    background-color: black;
+}
+.social{
+    display: flex;
+    gap: 20px;
+margin-top: 100px;
+}
+i{
+    color: gray;
+    font-size: 20px;
+}
+i:hover{
+    color: orange;
+}
+
